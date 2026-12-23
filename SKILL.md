@@ -1,6 +1,6 @@
 ---
 name: idea2ppt
-description: Use idea2ppt to create template-faithful, editable PowerPoint decks from papers, reports, projects and a user-supplied PPTX template. Use whenever the user asks to read a final paper and template, plan a 5-minute defense or 7-10 slide talk, generate per-slide preview images before making the deck, apply a template one-to-one, rebuild a PPT with native editable text, shapes and tables, or turn approved slide previews into a final PPTX. Also trigger for Chinese requests such as 套用模板、结题汇报、答辩PPT、生成每页参考预览图、一比一实现可编辑PPT、根据论文和模板做汇报. Do not use for a text-only outline when template fidelity and an editable PPTX are not requested.
+description: Use idea2ppt to create template-faithful, editable PowerPoint decks from papers, reports, projects and a user-supplied PPTX template. Use whenever the user asks to read a final paper and template, plan a talk with a user-specified duration and slide budget, generate per-slide preview images before making the deck, apply a template one-to-one, rebuild a PPT with native editable text, shapes and tables, or turn approved slide previews into a final PPTX. Also trigger for Chinese requests such as 套用模板、结题汇报、答辩PPT、组会汇报、生成每页参考预览图、一比一实现可编辑PPT、根据论文和模板做汇报. Do not use for a text-only outline when template fidelity and an editable PPTX are not requested.
 ---
 
 # idea2ppt
@@ -47,7 +47,9 @@ Read `references/workflow.md` for the complete Stage A method and `references/te
 
 ### 2. Design the narrative before the visuals
 
-For a 5-minute defense, default to 8-9 content-bearing pages and a speaking budget near 4:50, leaving about 10 seconds for transitions. The user's requested range takes priority.
+Honor the user's total duration, slide count or range, audience, language, and desired depth. Duration is a task parameter, never a fixed skill constant. If the user specifies 3, 8, 12, or 20 minutes, allocate pages and speaking seconds to that budget. If duration or page count is missing, ask when it materially changes the design, or state a reasonable assumption based on the context and make it easy for the user to revise.
+
+As one reference point only, a 5-minute research talk often works with 8-9 content-bearing pages and a speaking budget near 4:50. Treat that as an example, not a default that overrides the user. When only the duration is given, choose a page count that fits the content density and can be delivered comfortably within the time.
 
 A strong default sequence for a research talk is:
 
@@ -65,11 +67,11 @@ Adapt this sequence to the paper. Do not force three innovations when the work h
 
 Write a `plan.md` containing:
 
-- a time table with start and end times,
+- a time table with start and end times that totals the user-specified duration,
 - each slide's purpose and main takeaway,
 - the original template page and layout pattern to inherit,
 - source section, figure or table for each factual claim,
-- speaker script that fits the time budget,
+- a speaker script calibrated to the user-specified time budget,
 - definitions, denominators, comparison baselines and caveats.
 
 ### 3. Build a fixed-canvas HTML preview for each slide

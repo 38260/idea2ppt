@@ -4,9 +4,11 @@
 
 版本：`0.1.0`
 
+GitHub：<https://github.com/38260/idea2ppt>
+
 ## 能力范围
 
-- 阅读论文终稿与模板，规划 5 分钟、7 到 10 页结题汇报。
+- 阅读论文终稿与模板，按用户指定的汇报时长、页数或页数范围规划结题、答辩和组会汇报。
 - 先生成每页高清参考预览，支持用户逐页评审后再制作。
 - 沿用模板母版和页面尺寸，用原生文本框、形状、渐变和表格重建 PPTX。
 - 从论文 PDF 提取架构图、曲线、公式图与样例。
@@ -53,6 +55,7 @@ idea2ppt/
 Windows PowerShell 示例：
 
 ```powershell
+git clone https://github.com/38260/idea2ppt.git D:/skills/idea2ppt
 $source = 'D:/skills/idea2ppt'
 $target = Join-Path $HOME '.codex/skills/idea2ppt'
 Copy-Item -LiteralPath $source -Destination $target -Recurse
@@ -93,7 +96,7 @@ python scripts/smoke_test.py
 
 ```text
 根目录有我的论文终稿和 PPT 模板。请用 idea2ppt：
-根据论文和模板规划一个 5 分钟、7 到 10 页的结题汇报，
+根据论文和模板规划一个 8 分钟、10 到 12 页的组会汇报，
 每页生成一张最终参考预览图，放到单独文件夹，先不要制作 PPT。
 ```
 
@@ -103,6 +106,8 @@ python scripts/smoke_test.py
 - 每页一张高清 PNG。
 - 可选的 `overview.png` 总览。
 - 预览阶段不生成 PPTX。
+
+汇报时长、页数范围、听众和讲述深度均可由用户定制。Skill 不把 5 分钟或固定页数写死。用户没有指定时，Agent 应先询问关键约束，或说明采用的合理假设和可调整方式。
 
 ### 阶段 B，转为可编辑 PPT
 
