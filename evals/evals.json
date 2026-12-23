@@ -1,0 +1,23 @@
+{
+  "skill_name": "idea2ppt",
+  "evals": [
+    {
+      "id": 1,
+      "name": "preview-only-defense",
+      "prompt": "根目录有我的中英文论文终稿和蓝色答辩PPT模板。请根据论文和模板规划一个5分钟、7到10页的结题汇报，先给每页生成最终参考预览图，放到单独文件夹，不制作PPT。",
+      "expected_output": "先分析论文与模板，交付时间表和逐页规划、每页一张固定比例高清PNG、总览和口播稿，不生成PPTX。"
+    },
+    {
+      "id": 2,
+      "name": "approved-preview-to-editable-pptx",
+      "prompt": "预览我确认可以直接用。请参考预览图一比一实现为最终可编辑PPT，保留模板校标和蓝色风格，文字、流程和结果表格可编辑，最后用PowerPoint渲染检查。",
+      "expected_output": "沿用原模板尺寸与母版，用原生文本、形状、渐变和表格重建，论文图作为图片，写入隐藏备注，导出逐页PNG并报告结构与渲染验收。"
+    },
+    {
+      "id": 3,
+      "name": "different-template-size",
+      "prompt": "这个模板不是常见的13.333英寸，页面实际尺寸不同。请根据模板真实大小换算预览坐标和字号，不要整页贴图，输出原生可编辑PPT。",
+      "expected_output": "从PPTX读取实际EMU和磅值，按比例换算位置、字号、线宽和圆角，使用原生对象并经真实PowerPoint渲染验证。"
+    }
+  ]
+}

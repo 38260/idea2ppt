@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=1280, initial-scale=1">
+  <title>Slide preview starter</title>
+  <style>
+    :root {
+      --accent: #003690;
+      --accent-mid: #406cab;
+      --pale: #e2eaf2;
+      --ink: #162232;
+      --muted: #445367;
+      --font: "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: #fff; }
+    body { font: 22px/1.46 var(--font); color: var(--ink); }
+    .slide {
+      position: relative;
+      width: 1280px;
+      height: 720px;
+      overflow: hidden;
+      background: #fff;
+      border-bottom: 16px solid var(--accent);
+    }
+    header {
+      position: absolute;
+      left: 31px;
+      top: 15px;
+      width: 1222px;
+      height: 78px;
+      display: flex;
+      align-items: center;
+      border-bottom: 2px solid #d5d5d5;
+    }
+    .badge {
+      width: 56px;
+      height: 56px;
+      line-height: 56px;
+      border-radius: 9px;
+      background: var(--accent);
+      color: #fff;
+      text-align: center;
+      font-size: 32px;
+      font-weight: 700;
+    }
+    h1 {
+      margin: 0 0 0 28px;
+      padding: 0 24px;
+      width: 827px;
+      height: 59px;
+      line-height: 59px;
+      font-size: 35px;
+      color: var(--accent);
+      background: linear-gradient(90deg, var(--pale) 0%, var(--pale) 35%, #fff 93%);
+      white-space: nowrap;
+    }
+    .logo {
+      position: absolute;
+      right: 0;
+      top: 3px;
+      width: 280px;
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      font-size: 20px;
+      font-weight: 700;
+    }
+    .takeaway {
+      position: absolute;
+      left: 33px;
+      top: 112px;
+      width: 1214px;
+      height: 70px;
+      display: flex;
+      align-items: center;
+      padding: 0 20px;
+      border: 1.5px dashed #98b3cf;
+      background: linear-gradient(90deg, #e3ebf3, #fff);
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    .content {
+      position: absolute;
+      left: 33px;
+      top: 207px;
+      width: 1214px;
+      height: 466px;
+      border: 1.5px solid #acb4bc;
+      border-radius: 7px;
+      background: #fff;
+      padding: 25px;
+    }
+    .content h2 {
+      margin: 0 0 14px;
+      color: var(--accent);
+      font-size: 28px;
+    }
+    .footer-band {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 1280px;
+      height: 62px;
+      line-height: 62px;
+      text-align: center;
+      background: var(--accent);
+      color: #fff;
+      font-size: 25px;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <main class="slide">
+    <header>
+      <div class="badge">01</div>
+      <h1>在这里写本页的结论式标题</h1>
+      <div class="logo">替换为模板校标或机构标识</div>
+    </header>
+    <div class="takeaway">在这里写一句听众需要记住的结论</div>
+    <section class="content">
+      <h2>在这里放论文原图、原生表格或三栏要点</h2>
+      <p>先按论文和模板确定内容结构，再调整配色、字号和间距。最终交付前删除所有占位文字。</p>
+    </section>
+    <div class="footer-band">用一句总结收束本页</div>
+  </main>
+</body>
+</html>

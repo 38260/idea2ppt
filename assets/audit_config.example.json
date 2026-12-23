@@ -1,0 +1,35 @@
+{
+  "slide_count": 2,
+  "slide_size_emu": [12192000, 6858000],
+  "font": "Microsoft YaHei",
+  "notes_required": true,
+  "bounds_tolerance_emu": 12700,
+  "forbidden_markers": ["XXXX", "请插入图片", "<em>", "</em>"],
+  "min_total_native_text_boxes": 4,
+  "min_total_pictures": 1,
+  "min_total_native_tables": 1,
+  "render_size": [1920, 1080],
+  "slides": [
+    {
+      "index": 1,
+      "required_text": ["示例标题", "核心结论"],
+      "min_text_boxes": 3,
+      "notes_contains": ["示例口播"]
+    },
+    {
+      "index": 2,
+      "required_text": ["原生结果表"],
+      "native_tables": 1,
+      "tables": [
+        {
+          "data": [
+            ["方法", "分数"],
+            ["基线", "1.0"],
+            ["改进", "2.0"]
+          ]
+        }
+      ],
+      "notes_min_chars": 5
+    }
+  ]
+}
